@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice Route Pune | Best Restaurant in Pune - Book a Table Now</title>
+<meta name="description" content="Top-rated restaurant in Pune. Authentic flavors, live music, and family dining. Book your table now and get 20% off on your first visit!">
+<style>
+  :root{
+    --primary:#c0392b;
+    --secondary:#f39c12;
+    --dark:#1a1a1a;
+    --light:#fdf6ec;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif;}
+  body{background:var(--light);color:var(--dark);scroll-behavior:smooth;}
+  a{text-decoration:none;}
+  .container{max-width:1100px;margin:0 auto;padding:0 20px;}
+
+  /* NAVBAR */
+  header{background:var(--dark);position:sticky;top:0;z-index:999;padding:12px 0;}
+  header .container{display:flex;justify-content:space-between;align-items:center;}
+  .logo{color:#fff;font-size:22px;font-weight:700;}
+  .logo span{color:var(--secondary);}
+  nav a{color:#fff;margin-left:20px;font-size:15px;}
+  .nav-cta{background:var(--primary);padding:8px 16px;border-radius:6px;}
+
+  /* HERO */
+  .hero{
+    background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    color:#fff;padding:100px 0 80px;text-align:center;
+  }
+  .hero h1{font-size:42px;margin-bottom:15px;}
+  .hero p{font-size:18px;margin-bottom:25px;}
+  .badge{background:var(--secondary);color:#000;padding:6px 14px;border-radius:20px;font-weight:600;font-size:14px;display:inline-block;margin-bottom:20px;}
+  .btn{
+    display:inline-block;background:var(--primary);color:#fff;padding:14px 30px;
+    border-radius:8px;font-weight:600;font-size:16px;border:none;cursor:pointer;transition:.3s;
+  }
+  .btn:hover{background:#a83224;}
+  .btn-outline{border:2px solid #fff;color:#fff;margin-left:10px;padding:12px 28px;}
+
+  /* SECTION TITLES */
+  .section-title{text-align:center;margin-bottom:40px;}
+  .section-title h2{font-size:32px;color:var(--primary);}
+  .section-title p{color:#555;margin-top:8px;}
+
+  section{padding:60px 0;}
+
+  /* OFFER + FORM */
+  .lead-section{background:#fff;}
+  .lead-wrap{display:flex;flex-wrap:wrap;gap:40px;align-items:center;}
+  .lead-info{flex:1;min-width:280px;}
+  .lead-info h3{font-size:26px;color:var(--primary);margin-bottom:15px;}
+  .lead-info ul{margin-top:15px;padding-left:20px;}
+  .lead-info li{margin-bottom:8px;}
+  .lead-form{
+    flex:1;min-width:300px;background:var(--light);padding:30px;border-radius:12px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.08);
+  }
+  .lead-form h3{margin-bottom:15px;color:var(--dark);}
+  .lead-form input,.lead-form select{
+    width:100%;padding:12px;margin-bottom:14px;border:1px solid #ccc;border-radius:6px;font-size:15px;
+  }
+  .lead-form button{width:100%;padding:14px;font-size:16px;}
+  .form-note{font-size:12px;color:#777;margin-top:8px;text-align:center;}
+
+  /* MENU */
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;}
+  .menu-card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.08);}
+  .menu-card img{width:100%;height:160px;object-fit:cover;}
+  .menu-card .info{padding:15px;}
+  .menu-card .info h4{color:var(--primary);margin-bottom:5px;}
+  .menu-card .info p{font-size:14px;color:#555;}
+  .menu-card .price{font-weight:700;color:var(--dark);margin-top:8px;}
+
+  /* TESTIMONIALS */
+  .testimonials{background:var(--dark);color:#fff;}
+  .testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+  .testi-card{background:#2b2b2b;padding:25px;border-radius:10px;}
+  .stars{color:var(--secondary);margin-bottom:10px;}
+
+  /* MAP + CONTACT */
+  .map-section{display:flex;flex-wrap:wrap;gap:30px;}
+  .map-box{flex:1;min-width:280px;}
+  .map-box iframe{width:100%;height:300px;border:0;border-radius:10px;}
+  .contact-info{flex:1;min-width:280px;}
+  .contact-info p{margin-bottom:12px;font-size:16px;}
+  .contact-info a{color:var(--primary);font-weight:600;}
+
+  /* FOOTER */
+  footer{background:var(--dark);color:#ccc;text-align:center;padding:25px 0;font-size:14px;}
+
+  /* STICKY MOBILE BAR */
+  .sticky-bar{
+    position:fixed;bottom:0;left:0;width:100%;background:var(--primary);
+    display:flex;z-index:1000;
+  }
+  .sticky-bar a{
+    flex:1;text-align:center;color:#fff;padding:14px 0;font-weight:600;
+  }
+  .sticky-bar a:first-child{background:#25D366;}
+
+  @media(max-width:768px){
+    .hero h1{font-size:30px;}
+    nav a{margin-left:12px;font-size:13px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">Spice<span>Route</span> Pune</div>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Location</a>
+      <a href="#book" class="nav-cta">Book Table</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge">🔥 Flat 20% OFF for first-time visitors</span>
+    <h1>Pune's Favorite Multi-Cuisine Restaurant</h1>
+    <p>Authentic flavors • Live music • Family friendly dining in Koregaon Park, Pune</p>
+    <a href="#book" class="btn">Reserve a Table</a>
+    <a href="tel:+919999999999" class="btn btn-outline">Call Now</a>
+  </div>
+</section>
+
+<section class="lead-section" id="book">
+  <div class="container lead-wrap">
+    <div class="lead-info">
+      <h3>Get 20% Off Your First Visit</h3>
+      <p>Fill this quick form and our team will confirm your reservation within 15 minutes. No spam, just great food.</p>
+      <ul>
+        <li>✅ Guaranteed table on weekends</li>
+        <li>✅ Free birthday dessert on request</li>
+        <li>✅ Priority seating for families & groups</li>
+        <li>✅ Home delivery & takeaway available</li>
+      </ul>
+    </div>
+
+    <div class="lead-form">
+      <h3>Book Your Table Now</h3>
+      <form id="leadForm" action="#" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
+        <input type="date" name="date" required>
+        <select name="guests" required>
+          <option value="">Number of Guests</option>
+          <option>1-2</option>
+          <option>3-5</option>
+          <option>6-10</option>
+          <option>10+</option>
+        </select>
+        <input type="text" name="occasion" placeholder="Occasion (optional)">
+        <button type="submit" class="btn">Claim My 20% Off</button>
+      </form>
+      <p class="form-note">By submitting, you agree to receive a callback/WhatsApp confirmation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Signature Dishes</h2>
+      <p>Handpicked favorites loved by Pune foodies</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=500&q=80" alt="Paneer Tikka">
+        <div class="info">
+          <h4>Paneer Tikka</h4>
+          <p>Char-grilled cottage cheese with house spices</p>
+          <div class="price">₹280</div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=500&q=80" alt="Butter Chicken">
+        <div class="info">
+          <h4>Butter Chicken</h4>
+          <p>Creamy tomato gravy, tandoor roasted chicken</p>
+          <div class="price">₹350</div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1601924582970-9238bcb495d9?auto=format&fit=crop&w=500&q=80" alt="Biryani">
+        <div class="info">
+          <h4>Hyderabadi Biryani</h4>
+          <p>Slow-cooked basmati rice with aromatic spices</p>
+          <div class="price">₹320</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials" id="reviews">
+  <div class="container">
+    <div class="section-title">
+      <h2 style="color:var(--secondary)">What Our Guests Say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Best biryani in Pune, hands down. The ambience is perfect for family dinners."</p>
+        <strong>- Rohan S.</strong>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Booked through the website, got instant confirmation and the 20% discount. Great service!"</p>
+        <strong>- Priya M.</strong>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★☆</div>
+        <p>"Loved the live music on weekends. Will definitely come back with friends."</p>
+        <strong>- Amit K.</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-title">
+      <h2>Visit Us in Pune</h2>
+    </div>
+    <div class="map-section">
+      <div class="map-box">
+        <iframe src="https://www.google.com/maps?q=Koregaon+Park,Pune&output=embed"></iframe>
+      </div>
+      <div class="contact-info">
+        <p><strong>Address:</strong> 123 North Main Road, Koregaon Park, Pune - 411001</p>
+        <p><strong>Phone:</strong> <a href="tel:+919999999999">+91 99999 99999</a></p>
+        <p><strong>Hours:</strong> 11:00 AM - 11:00 PM (All days)</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/919999999999" target="_blank">Chat with us</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Spice Route Pune. All rights reserved.</p>
+</footer>
+
+<div class="sticky-bar">
+  <a href="https://wa.me/919999999999" target="_blank">💬 WhatsApp</a>
+  <a href="#book">🍽️ Book Table</a>
+</div>
+
+<script>
+document.getElementById('leadForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = this.name.value;
+  const phone = this.phone.value;
+  alert('Thanks ' + name + '! We will confirm your table on ' + phone + ' shortly via WhatsApp/Call.');
+  // Replace above with actual backend/API call, e.g. fetch('/api/leads', {method:'POST', body: new FormData(this)})
+  this.reset();
+});
+</script>
+
+</body>
+</html>
